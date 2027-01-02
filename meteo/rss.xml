@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<rss version="2.0" 
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" >
+
+
+
+  <channel>
+    <title>Condiciones clim&#225;ticas : Fuenterrebollo S. P., 40330 Fuenterrebollo, SEGOVIA, ES</title>
+    <link></link>
+    <description>Condiciones actuales y sumarios diarios, mensuales y anuales</description>
+    <language>"es"</language>
+    <pubDate>Sat, 02 Jan 2027 19:43:00 CET</pubDate>
+
+    <lastBuildDate>Sat, 02 Jan 2027 19:43:00 CET</lastBuildDate>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <generator>weewx 4.9.1</generator>
+    <ttl>1.0 minuto</ttl>
+
+    <item>
+      <title>Condiciones clim&#225;ticas al 01/02/27 19:43:00</title>
+      <link></link>
+      <description>
+        Temperatura en el exterior: 7.6&#176;C;
+        Temperatura en el interior: 22.6&#176;C;
+        Bar&#243;metro: 1013.2 mbar;
+        Viento: 0 mph de    N/A;
+        Lluvia: 0.0 mm;
+        Promedio de lluvia: 0.0 mm/h;
+        Factor de sensaci&#243;n t&#233;rmica: 7.6&#176;C;
+        &#205;ndice de calor: 6.9&#176;C;
+        Punto de roc&#237;o: 6.5&#176;C;
+        Humedad: 93%;
+        Humedad en el interior: 48%;
+      </description>
+      <pubDate>Sat, 02 Jan 2027 19:43:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Tiempo: 01/02/27 19:43:00<br/>
+        Temperatura en el exterior: 7.6&#176;C<br/>
+        Temperatura en el interior: 22.6&#176;C<br/>
+        Bar&#243;metro: 1013.2 mbar<br/>
+        Viento: 0 mph de    N/A;
+        Lluvia: 0.0 mm<br/>
+        Promedio de lluvia: 0.0 mm/h<br/>
+        Factor de sensaci&#243;n t&#233;rmica: 7.6&#176;C<br/>
+        &#205;ndice de calor: 6.9&#176;C<br/>
+        Punto de roc&#237;o: 6.5&#176;C<br/>
+        Humedad: 93%<br/>
+        Humedad en el interior: 48%<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Resumen diario del tiempo al 01/02/27 19:43:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: 6.4&#176;C at 00:43:29;
+        Max Temperatura en el exterior: 9.2&#176;C at 14:56:55;
+        Min Temperatura en el interior: 19.4&#176;C at 12:08:56;
+        Max Temperatura en el interior: 22.6&#176;C at 19:31:11;
+        Min Bar&#243;metro: 1011.1 mbar at 15:35:19;
+        Max Bar&#243;metro: 1017.6 mbar at 00:18:57;
+        Max Viento: 38 mph de 250&#176; at 02:17:20;
+        Lluvia: 4.6 mm;
+        Max Promedio de lluvia: 4.1 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: 2.5&#176;C at 01:14:25;
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 14:57:59;
+        Min &#205;ndice de calor: 5.4&#176;C at 01:15:29;
+        Max &#205;ndice de calor: 8.8&#176;C at 14:56:55;
+        Min Punto de roc&#237;o: 4.5&#176;C at 01:15:29;
+        Max Punto de roc&#237;o: 9.0&#176;C at 14:56:55;
+        Min Humedad: 87% at 06:15:12;
+        Max Humedad: 99% at 13:44:07;
+        Min Humedad en el interior: 45% at 10:14:40;
+        Max Humedad en el interior: 49% at 19:41:51;
+      </description>
+      <pubDate>Sat, 02 Jan 2027 19:43:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen diario del tiempo al 02 Jan 2027<br/>
+        Min Temperatura en el exterior: 6.4&#176;C at 00:43:29<br/>
+        Max Temperatura en el exterior: 9.2&#176;C at 14:56:55<br/>
+        Min Temperatura en el interior: 19.4&#176;C at 12:08:56<br/>
+        Max Temperatura en el interior: 22.6&#176;C at 19:31:11<br/>
+        Min Bar&#243;metro: 1011.1 mbar at 15:35:19<br/>
+        Max Bar&#243;metro: 1017.6 mbar at 00:18:57<br/>
+        Max Viento: 38 mph de 250&#176; at 02:17:20<br/>
+        Lluvia: 4.6 mm<br/>
+        Max Promedio de lluvia: 4.1 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: 2.5&#176;C at 01:14:25<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 14:57:59<br/>
+        Min &#205;ndice de calor: 5.4&#176;C at 01:15:29<br/>
+        Max &#205;ndice de calor: 8.8&#176;C at 14:56:55<br/>
+        Min Punto de roc&#237;o: 4.5&#176;C at 01:15:29<br/>
+        Max Punto de roc&#237;o: 9.0&#176;C at 14:56:55<br/>
+        Min Humedad: 87% at 06:15:12<br/>
+        Max Humedad: 99% at 13:44:07<br/>
+        Min Humedad en el interior: 45% at 10:14:40<br/>
+        Max Humedad en el interior: 49% at 19:41:51<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Resumen mensual del tiempo al 01/02/27 19:43:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: 0.0&#176;C at 01/01/27 01:52:17;
+        Max Temperatura en el exterior: 9.2&#176;C at 01/02/27 14:56:55;
+        Min Temperatura en el interior: 18.1&#176;C at 01/01/27 12:07:45;
+        Max Temperatura en el interior: 22.6&#176;C at 01/01/27 01:03:13;
+        Min Bar&#243;metro: 1011.1 mbar at 01/02/27 15:35:19;
+        Max Bar&#243;metro: 1023.1 mbar at 01/01/27 00:10:57;
+        Max Viento: 38 mph de 250&#176; at 01/02/27 02:17:20;
+        Lluvia: 4.6 mm;
+        Max Promedio de lluvia: 4.1 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: -3.8&#176;C at 01/01/27 00:53:37;
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 01/02/27 14:57:59;
+        Min &#205;ndice de calor: 0.0&#176;C at 01/01/27 01:52:17;
+        Max &#205;ndice de calor: 8.8&#176;C at 01/02/27 14:56:55;
+        Min Punto de roc&#237;o: -0.8&#176;C at 01/01/27 00:49:21;
+        Max Punto de roc&#237;o: 9.0&#176;C at 01/02/27 14:56:55;
+        Min Humedad: 84% at 01/01/27 13:51:13;
+        Max Humedad: 99% at 01/02/27 13:44:07;
+        Min Humedad en el interior: 44% at 01/01/27 22:26:56;
+        Max Humedad en el interior: 49% at 01/01/27 00:32:17;
+      </description>
+      <pubDate>Sat, 02 Jan 2027 19:43:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen mensual del tiempo al 01 Jan 2027<br/>
+        Min Temperatura en el exterior: 0.0&#176;C at 01/01/27 01:52:17<br/>
+        Max Temperatura en el exterior: 9.2&#176;C at 01/02/27 14:56:55<br/>
+        Min Temperatura en el interior: 18.1&#176;C at 01/01/27 12:07:45<br/>
+        Max Temperatura en el interior: 22.6&#176;C at 01/01/27 01:03:13<br/>
+        Min Bar&#243;metro: 1011.1 mbar at 01/02/27 15:35:19<br/>
+        Max Bar&#243;metro: 1023.1 mbar at 01/01/27 00:10:57<br/>
+        Max Viento: 38 mph de 250&#176; at 01/02/27 02:17:20<br/>
+        Lluvia: 4.6 mm<br/>
+        Max Promedio de lluvia: 4.1 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: -3.8&#176;C at 01/01/27 00:53:37<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 01/02/27 14:57:59<br/>
+        Min &#205;ndice de calor: 0.0&#176;C at 01/01/27 01:52:17<br/>
+        Max &#205;ndice de calor: 8.8&#176;C at 01/02/27 14:56:55<br/>
+        Min Punto de roc&#237;o: -0.8&#176;C at 01/01/27 00:49:21<br/>
+        Max Punto de roc&#237;o: 9.0&#176;C at 01/02/27 14:56:55<br/>
+        Min Humedad: 84% at 01/01/27 13:51:13<br/>
+        Max Humedad: 99% at 01/02/27 13:44:07<br/>
+        Min Humedad en el interior: 44% at 01/01/27 22:26:56<br/>
+        Max Humedad en el interior: 49% at 01/01/27 00:32:17<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>Resumen anual del clima al 01/02/27 19:43:00</title>
+      <link></link>
+      <description>
+        Min Temperatura en el exterior: 0.0&#176;C at 01/01/27 01:52:17;
+        Max Temperatura en el exterior: 9.2&#176;C at 01/02/27 14:56:55;
+        Min Temperatura en el interior: 18.1&#176;C at 01/01/27 12:07:45;
+        Max Temperatura en el interior: 22.6&#176;C at 01/01/27 01:03:13;
+        Min Bar&#243;metro: 1011.1 mbar at 01/02/27 15:35:19;
+        Max Bar&#243;metro: 1023.1 mbar at 01/01/27 00:10:57;
+        Max Viento: 38 mph de 250&#176; at 01/02/27 02:17:20;
+        Lluvia: 4.6 mm;
+        Max Promedio de lluvia: 4.1 mm/h;
+        Min Factor de sensaci&#243;n t&#233;rmica: -3.8&#176;C at 01/01/27 00:53:37;
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 01/02/27 14:57:59;
+        Min &#205;ndice de calor: 0.0&#176;C at 01/01/27 01:52:17;
+        Max &#205;ndice de calor: 8.8&#176;C at 01/02/27 14:56:55;
+        Min Punto de roc&#237;o: -0.8&#176;C at 01/01/27 00:49:21;
+        Max Punto de roc&#237;o: 9.0&#176;C at 01/02/27 14:56:55;
+        Min Humedad: 84% at 01/01/27 13:51:13;
+        Max Humedad: 99% at 01/02/27 13:44:07;
+        Min Humedad en el interior: 44% at 01/01/27 22:26:56;
+        Max Humedad en el interior: 49% at 01/01/27 00:32:17;
+      </description>
+      <pubDate>Sat, 02 Jan 2027 19:43:00 CET</pubDate>
+      <geo:lat>41.29523468</geo:lat>
+      <geo:long>-3.93256903</geo:long>
+      <content:encoded><![CDATA[
+      <p>
+      Resumen anual del clima al 01 Jan 2027<br/>
+        Min Temperatura en el exterior: 0.0&#176;C at 01/01/27 01:52:17<br/>
+        Max Temperatura en el exterior: 9.2&#176;C at 01/02/27 14:56:55<br/>
+        Min Temperatura en el interior: 18.1&#176;C at 01/01/27 12:07:45<br/>
+        Max Temperatura en el interior: 22.6&#176;C at 01/01/27 01:03:13<br/>
+        Min Bar&#243;metro: 1011.1 mbar at 01/02/27 15:35:19<br/>
+        Max Bar&#243;metro: 1023.1 mbar at 01/01/27 00:10:57<br/>
+        Max Viento: 38 mph de 250&#176; at 01/02/27 02:17:20<br/>
+        Lluvia: 4.6 mm<br/>
+        Max Promedio de lluvia: 4.1 mm/h<br/>
+        Min Factor de sensaci&#243;n t&#233;rmica: -3.8&#176;C at 01/01/27 00:53:37<br/>
+        Max Factor de sensaci&#243;n t&#233;rmica: 9.2&#176;C at 01/02/27 14:57:59<br/>
+        Min &#205;ndice de calor: 0.0&#176;C at 01/01/27 01:52:17<br/>
+        Max &#205;ndice de calor: 8.8&#176;C at 01/02/27 14:56:55<br/>
+        Min Punto de roc&#237;o: -0.8&#176;C at 01/01/27 00:49:21<br/>
+        Max Punto de roc&#237;o: 9.0&#176;C at 01/02/27 14:56:55<br/>
+        Min Humedad: 84% at 01/01/27 13:51:13<br/>
+        Max Humedad: 99% at 01/02/27 13:44:07<br/>
+        Min Humedad en el interior: 44% at 01/01/27 22:26:56<br/>
+        Max Humedad en el interior: 49% at 01/01/27 00:32:17<br/>
+      </p>
+      ]]></content:encoded>
+    </item>
+
+  </channel>
+</rss>
